@@ -1,0 +1,156 @@
+body {
+    margin: 0;
+    font-family: 'Open Sans', sans-serif;
+    color: #e0ffe0;
+    text-align: center;
+    background: #001127;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+
+/* ==== SECCIÓN PRINCIPAL ==== */
+.hero {
+    padding: 60px 20px;
+}
+
+.container-grid {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+    flex-wrap: wrap;
+}
+
+
+/* ==== TARJETAS LATERALES ==== */
+.col {
+    flex: 2;
+    background: #001127;
+    border-radius: 15px;
+    padding: 80px 30px;
+    color: #b8ffbf;
+    box-shadow: 0 0 25px rgba(0, 255, 128, 0.15);
+    border: 2px solid #00ff88;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s;
+}
+
+.col:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 35px rgba(0, 255, 128, 0.4);
+    border-color: #00ffb3;
+}
+
+
+/* ==== COLUMNA CENTRAL ==== */
+.center {
+    flex: 3;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 80px 40px;
+    color: #d0ffd0;
+    box-shadow: 0 0 30px rgba(0, 255, 128, 0.15);
+    border: 2px solid #00ff88;
+}
+
+
+/* ==== IMÁGENES ==== */
+.col img {
+    max-width: 100%;
+    border-radius: 12px;
+    margin: 20px 0;
+    box-shadow: 0 5px 18px rgba(0, 255, 128, 0.25);
+}
+
+
+/* ==== TÍTULOS ==== */
+.title {
+    font-family: 'Anton', sans-serif;
+    font-size: 2.6rem;
+    color: #00ff99;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px rgba(0, 255, 128, 0.6);
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+    color: #aaffaa;
+}
+
+/* ==== LISTA DE ELEMENTOS ==== */
+.ingredients {
+    margin: 25px 0;
+}
+
+.ingredient {
+    padding: 10px;
+    border-bottom: 2px solid #00e676;
+    font-weight: bold;
+    color: #c0ffc0;
+}
+
+
+/* ==== BOTÓN ==== */
+.btn {
+    display: inline-block;
+    background: linear-gradient(90deg, #00b357, #00ff88);
+    color: #001D39;
+    padding: 14px 28px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 15px rgba(0, 255, 128, 0.4);
+}
+
+.btn:hover {
+    background: linear-gradient(90deg, #00ffb3, #00cc66);
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(0, 255, 128, 0.6);
+}
+
+
+/* ==== SECCIÓN DE PEDIDO ==== */
+.order {
+    background: #00172a;
+    color: #b8ffbf;
+    padding: 50px 20px;
+    margin-top: 60px;
+    border-top: 5px solid #00ff88;
+}
+
+.container-order {
+    max-width: 600px;
+    margin: auto;
+}
+
+
+/* ==== FOOTER ==== */
+.footer {
+    background: #001127;
+    color: #aaffb0;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+    margin-top: 60px;
+    border-top: 2px solid #00e676;
+}
+
+
+/* ==== RESPONSIVE ==== */
+@media (max-width: 900px) {
+    .container-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .col, .center {
+        width: 90%;
+        padding: 50px 20px;
+    }
+}
